@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "a-mem"
+name = "iflow-mcp_diaaaj-a-mem"
 version = "0.2.6"
 description = "Self-evolving memory system for AI agents with semantic search and knowledge graph capabilities. Includes MCP server for Claude and other AI assistants."
 readme = "README.md"
@@ -41,7 +41,7 @@ exclude = ["tests*"]
 agentic_memory_mcp = ["session-start.sh", "templates/*.html"]
 
 [project.scripts]
-a-mem-mcp = "agentic_memory_mcp.server:main"
+iflow-mcp_diaaaj-a-mem = "agentic_memory_mcp.server:main"
 a-mem-install-hook = "agentic_memory_mcp.install_hook:main"
 a-mem-uninstall-hook = "agentic_memory_mcp.install_hook:main_uninstall"
 a-mem-viz = "agentic_memory_mcp.viz:main"
